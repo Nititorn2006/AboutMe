@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<sml stylesheet type="text/css" href="style.css"?>
+<?xml -stylesheet type="text/css" href="style.css"?>
 
 <profile>
     <Name>Nititorn Wongsuwan</Name>
