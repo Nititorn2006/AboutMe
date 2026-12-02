@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/css" href="style.css"?>
+<about>
+    <name>Nititorn Wongsuwan</name>
+    <details>
+        <hobby>Hobby: Play games</hobby>
+        <movie>Movie: 100 Days of Deception</movie>
+        <Music>Music: Every End of The Day - IU</Music>
+    </details>
+</about>
