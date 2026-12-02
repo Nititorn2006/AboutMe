@@ -4,8 +4,11 @@
     <name>Nititorn Wongsuwan</name>
     <details>
         <hobby>Hobby: Play games</hobby>
-        <movie>Movie: 100 Days of Deception</movie>
-        <music>Music: Every End of The Day - IU</music>
-        <![CDATA[ <a href="https://www.youtube.com/watch?v=T9jF5hJyFwo">Every End of The Day - IU</a> ]]>
+        <movie>Movie: 
+            <a xmlns="http://www.w3.org/1999/xhtml" href="https://www.imdb.com/title/tt39201866/">100 Days of Deception</a>
+        </movie>
+        <music>Music: 
+            <a xmlns="http://www.w3.org/1999/xhtml" href="https://www.youtube.com/watch?v=T9jF5hJyFwo">Every End of The Day - IU</a>
+        </music>
     </details>
 </about>
